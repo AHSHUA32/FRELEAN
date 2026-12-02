@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(schema\.sql|README\.md|config\.php|create-admin\.php|Dockerfile)$">
+Require all denied
+</FilesMatch>
